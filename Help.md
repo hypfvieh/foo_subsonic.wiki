@@ -16,6 +16,9 @@ URL => Enter the URL to your Subsonic Server, e.g. http://subsonic.server or htt
 If you use self-signed (or 'invalid') certificates (when using https), check the checkbox "Allow self-signed Certificates".
 
 In Field "Username" and "Password" enter your login. 
+If you don't want to save your credentials, leave them blank. 
+You will then be asked for your login data when trying to connect to subsonic server.
+
 **CAUTION** Subsonic's API usually uses unencrypted passwords. It is advised to create a seperate user for streaming with a minimal set of permissions. The support of md5-hashes are only available in Subsonic 1.13 and higher. This API version is currently not supported by foo_subsonic.
 
 To somehow increase security you should enable "Send Password Hex-Encoded". This is not an encryption!
