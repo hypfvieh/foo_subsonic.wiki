@@ -70,6 +70,11 @@ Downloading the Album list can take some time, depending on how many albums/song
 If you already have downloaded the list of artists/albums/tracks, you can update an individual artist by right clicking the artist and selected "update selected artist".
 This will requery all albums and tracks of this particular artist.
 
+## Updating an artist
+Sometimes, when you already have downloaded your catalog, you want to update a given artist because there are new albums for that artist on the server.
+
+To update the album list (including all tracks of these albums) of a specific artist, click on the artist with the left mouse button. Then click the right button and select 'Update selected artist'.
+
 ## Search
 
 If you don't want to download the complete subsonic library, you can use the "Search" menu to start querying the subsonic server.
